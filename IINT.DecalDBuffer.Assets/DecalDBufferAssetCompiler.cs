@@ -34,7 +34,7 @@ public class DecalDBufferAssetCompiler : AssetCompilerBase
         protected override Task<ResultStatus> DoCommandOverride(ICommandContext commandContext)
         {
             var contentManager = new ContentManager(MicrothreadLocalDatabases.ProviderService);
-            contentManager.Save(Url, new DecalDBufferData { Speed = Parameters.Speed });
+            contentManager.Save(Url, new Decal { });
             return Task.FromResult(ResultStatus.Successful);
         }
     }

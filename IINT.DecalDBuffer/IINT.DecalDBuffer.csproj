@@ -9,6 +9,10 @@
     <Description>A Stride plugin.</Description>
   </PropertyGroup>
   <ItemGroup>
+    <None Include="DecalComponentGizmo.cs" />
+    <None Include="DecalData.cs" />
+  </ItemGroup>
+  <ItemGroup>
     <!-- The companions a host loads on behalf of this package: the asset compiler takes the Assets one, the
          Game Studio both. A game references this project (or its package) only. -->
     <StrideCompanionProject Include="..\IINT.DecalDBuffer.Assets\IINT.DecalDBuffer.Assets.csproj" />
