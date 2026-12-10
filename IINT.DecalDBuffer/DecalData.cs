@@ -22,6 +22,4 @@ public class Decal
     }
 
     public Material Material { get; set; }
-
-
 }

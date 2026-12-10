@@ -1,0 +1,8 @@
+//TODO: A blank shader is left here.
+shader DecalProjection : ComputeColor
+{
+    override float4 Compute()
+    {
+        return float4(1, 1, 1, 1);
+    }
+};

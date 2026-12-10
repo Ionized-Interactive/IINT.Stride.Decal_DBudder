@@ -6,3 +6,6 @@ Meta:
     Authors: []
     Owners: []
     Dependencies: null
+AssetFolders:
+    -   Path: !dir Assets
+    -   Path: !dir Effects
