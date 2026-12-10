@@ -41,6 +41,7 @@ public class DecalComponentGizmo : IEntityGizmo
         set
         {
             _isSelected = value;
+            _bbox.Materials[0] = value ? _matSelected : _matDefault;
             _bbox.Enabled = _isSelected || _isEnabled;
         }
     }
@@ -101,12 +102,10 @@ public class DecalComponentGizmo : IEntityGizmo
         {
             Attributes =
             {
-                Emissive = new MaterialEmissiveMapFeature(new ComputeColor(new Color4(0.25f,0.75f,0.25f,0.05f).ToColorSpace(graphicsDevice.ColorSpace))) { UseAlpha = true },
+                Emissive = new MaterialEmissiveMapFeature(new ComputeColor(new Color4(1.0f,0.25f,0.25f,0.05f).ToColorSpace(graphicsDevice.ColorSpace))) { UseAlpha = true },
                 Transparency = new MaterialTransparencyBlendFeature()
             },
         });
-
-
 
         _bbox = new ModelComponent
         {
@@ -139,6 +138,6 @@ public class DecalComponentGizmo : IEntityGizmo
 
     public void Update()
     {
-        
+        _bbox.Entity.Transform.LocalMatrix = _decal.Entity.Transform.WorldMatrix;
     }
 }

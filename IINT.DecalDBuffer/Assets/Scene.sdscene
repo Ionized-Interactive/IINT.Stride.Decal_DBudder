@@ -1,0 +1,157 @@
+!SceneAsset
+Id: 4b21d642-f944-467c-9089-63728f164c04
+SerializedVersion: {Stride: 3.1.0.2}
+Tags: []
+ChildrenIds: []
+Offset: {X: 0.0, Y: 0.0, Z: 0.0}
+Hierarchy:
+    RootParts:
+        - ref!! 521e4b6b-12ff-41fa-ab79-95d99bc265ea
+        - ref!! 2601ca05-b947-4294-b04e-f6f989d59d41
+        - ref!! cdf119d7-6a1f-4a8d-8c85-b275b8d6180d
+        - ref!! 2657672c-f81b-4584-99d1-cf5db6b39a64
+        - ref!! 720a9e59-a421-4a9e-978b-b3e6f2c0f29b
+        - ref!! 3d12974e-2144-4d35-a559-5e8b4955902e
+        - ref!! 1e53c40a-cf15-40b4-8157-5b091331691a
+        - ref!! 76f243fa-8a60-4445-90e0-6cceb26f5ccf
+        - ref!! 7509c54c-4cf2-4d00-87c6-4281ff6a6b9d
+    Parts:
+        -   Entity:
+                Id: 1e53c40a-cf15-40b4-8157-5b091331691a
+                Name: Camera
+                Components:
+                    782649de57a8ea40226ffba68acb2ab5: !TransformComponent
+                        Id: 6ea70194-4ef3-4c86-abbb-7e1d92b6a124
+                        Position: {X: 0.050849862, Y: 0.5189335, Z: 2.1112094}
+                        Rotation: {X: -0.14578761, Y: 0.104314186, Z: -0.01546003, W: 0.9836796}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    2d2492be0891a610bdef206d264edc55: !CameraComponent
+                        Id: ae1e2850-d72b-436f-9445-881caf553abf
+                        Name: null
+                        Projection: Perspective
+                        Slot: a443064f-d89a-466b-850e-9c722c832ba3
+        -   Entity:
+                Id: 2601ca05-b947-4294-b04e-f6f989d59d41
+                Name: Plane
+                Components:
+                    825c825d85faa095648dacae3d076d8a: !TransformComponent
+                        Id: c88b4764-a5d5-4876-a4e3-01b60f070dc8
+                        Position: {X: 0.0, Y: 0.0, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 10.0, Y: 1.0, Z: 10.0}
+                        Children: {}
+                    530ac30de9d81ab7eb072bc45a98afdf: !ModelComponent
+                        Id: 20da054d-859d-4b38-855f-60740658771c
+                        Model: 68ea8d7f-5ffa-422d-80a5-0de4fd0f3974:Plane
+                        Materials:
+                            6e743c1bf27b3b653bff2fec4073c16d~0: ff72ebc3-930a-4e19-a27e-40db5f1ad48d:Material
+        -   Entity:
+                Id: 2657672c-f81b-4584-99d1-cf5db6b39a64
+                Name: GeoSphere
+                Components:
+                    a1db9f0ecf74f93428bfde45bacf1cb7: !TransformComponent
+                        Id: f2b2ab08-cb15-491d-86b3-2ff1e9c8dd42
+                        Position: {X: -0.19648969, Y: 0.0, Z: 0.15828693}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    e16fa52b7cc2d2821135da43d151492e: !ModelComponent
+                        Id: 7495a862-efcc-465e-8838-ccc7256dcb25
+                        Model: 71a93ab0-2ce8-47db-9f53-93b2bdad9b36:GeoSphere
+                        Materials: {}
+        -   Entity:
+                Id: 3d12974e-2144-4d35-a559-5e8b4955902e
+                Name: GeoSphere
+                Components:
+                    360951b455907f80b741f0045edbd9bc: !TransformComponent
+                        Id: 1ade1cc5-8336-4868-b7b6-7c5e0b1bd6cb
+                        Position: {X: -0.7863388, Y: 0.0, Z: 0.2598889}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    9fcb1322f234a86959fdd4c29fdaa215: !ModelComponent
+                        Id: 623671e4-99cc-4904-a657-8c93b14f97c6
+                        Model: 71a93ab0-2ce8-47db-9f53-93b2bdad9b36:GeoSphere
+                        Materials: {}
+        -   Entity:
+                Id: 521e4b6b-12ff-41fa-ab79-95d99bc265ea
+                Name: Skybox light
+                Components:
+                    c658248a0fe37595508e444520fc7864: !TransformComponent
+                        Id: 9ae18b1c-fcf9-408e-ba05-b114b15d9920
+                        Position: {X: 0.0, Y: -0.49268538, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    dcaf488e77962a9fb3dd9a857e48dcb5: !LightComponent
+                        Id: ffed443f-40c3-49f9-b2a9-232a00ffa720
+                        Type: !LightSkybox
+                            Skybox: 40eadb8f-4088-451b-bab5-26713704d9b6:Skybox (2)
+                    b5855fc17e99ca1e1f303544b7788b29: !BackgroundComponent
+                        Id: 08943df1-7840-4c41-bc46-5c7c923039c4
+                        Texture: fd7ad699-7a39-48b7-b4ba-283e4afcc948:skybox
+                        Intensity: 0.1
+        -   Entity:
+                Id: 720a9e59-a421-4a9e-978b-b3e6f2c0f29b
+                Name: GeoSphere
+                Components:
+                    f63bac6c6e8d4b39ae2a8c84b062eb4e: !TransformComponent
+                        Id: fc34d165-e0a1-4603-b718-7f4890fa2f98
+                        Position: {X: 0.2999502, Y: 0.0, Z: -0.13522604}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    c11549d23ef66221dc16d538dfe21bbf: !ModelComponent
+                        Id: 698dd8c6-473c-4592-92b2-af5c36fb5bf2
+                        Model: 71a93ab0-2ce8-47db-9f53-93b2bdad9b36:GeoSphere
+                        Materials: {}
+        -   Entity:
+                Id: 7509c54c-4cf2-4d00-87c6-4281ff6a6b9d
+                Name: Entity
+                Components:
+                    ba67aafa35dc41699c9ff4f1ff98f60b: !TransformComponent
+                        Id: cf1bd3fd-5e32-46cb-b2aa-d72c4a9dc578
+                        Position: {X: 1.6240745, Y: 0.00808616, Z: 1.2048583}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    0370174ec78e5b7d00d837398379af32: !DecalComponent
+                        Id: 4bc15b6c-8a8f-4f64-85b2-389b5a77e9c8
+                        Decal: 986bdf76-9d54-4c9f-8c1a-1b17e6287d08:decal
+                        Forward: {X: 0.0, Y: 1.0, Z: 0.0}
+        -   Entity:
+                Id: 76f243fa-8a60-4445-90e0-6cceb26f5ccf
+                Name: Entity
+                Components:
+                    ba67aafa35dc41699c9ff4f1ff98f60b: !TransformComponent
+                        Id: e7aa8001-b426-483b-8678-6446030c422e
+                        Position: {X: 0.4641701, Y: 0.00808616, Z: 0.49024352}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    0370174ec78e5b7d00d837398379af32: !DecalComponent
+                        Id: c931ece2-c4fb-426c-89ef-e7ff4b7bc259
+                        Decal: 986bdf76-9d54-4c9f-8c1a-1b17e6287d08:decal
+                        Forward: {X: 0.0, Y: 1.0, Z: 0.0}
+        -   Entity:
+                Id: cdf119d7-6a1f-4a8d-8c85-b275b8d6180d
+                Name: Directional light
+                Components:
+                    71f369445eddf3efdb2d9cdb80c0d5be: !TransformComponent
+                        Id: cc4410ba-5f39-487c-99b7-8261714e7671
+                        Position: {X: 0.0, Y: 2.0, Z: 0.0}
+                        Rotation: {X: -0.57357645, Y: 0.0, Z: 0.0, W: 0.81915206}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    c3e86e9e7d5e7931d18054bb86953145: !LightComponent
+                        Id: b9f02016-5596-4ba7-8d65-03fef577e65d
+                        Type: !LightDirectional
+                            Color: !ColorRgbProvider
+                                Value: {R: 1.0, G: 1.0, B: 1.0}
+                            Shadow:
+                                Size: Large
+                                DepthRange: {}
+                                PartitionMode: !LightDirectionalShadowMap.PartitionLogarithmic {}
+                                ComputeTransmittance: false
+                                BiasParameters: {}

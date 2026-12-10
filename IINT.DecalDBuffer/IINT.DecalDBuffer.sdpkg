@@ -9,3 +9,5 @@ Meta:
 AssetFolders:
     -   Path: !dir Assets
     -   Path: !dir Effects
+RootAssets:
+    - fd7ad699-7a39-48b7-b4ba-283e4afcc948:/IINT.DecalDBuffer/skybox

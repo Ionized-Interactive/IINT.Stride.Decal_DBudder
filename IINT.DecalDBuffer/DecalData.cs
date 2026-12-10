@@ -17,7 +17,9 @@ namespace IINT.DecalDBuffer;
 [ReferenceSerializer, DataSerializerGlobal(typeof(ReferenceSerializer<Decal>), Profile = "Content")]
 public class Decal
 {
+#pragma warning disable CS8618
     public Decal()
+#pragma warning restore CS8618
     {
     }
 

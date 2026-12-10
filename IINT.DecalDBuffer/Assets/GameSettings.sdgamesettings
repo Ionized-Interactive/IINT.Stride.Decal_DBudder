@@ -1,0 +1,25 @@
+!GameSettingsAsset
+Id: 65a7deed-55e7-4f95-ae93-db8d323cef0f
+SerializedVersion: {Stride: 3.1.0.1}
+Tags: []
+DefaultScene: 4b21d642-f944-467c-9089-63728f164c04:Scene
+GraphicsCompositor: 7532eccc-79da-445d-b1e1-a99396bd663d:GraphicsCompositor
+Defaults:
+    - !Stride.Assets.EditorSettings,Stride.Assets
+        RenderingMode: HDR
+    - !Stride.Input.InputSettings,Stride.Input
+        MaskCapturedInput: true
+    - !Stride.Graphics.RenderingSettings,Stride.Graphics
+        DefaultBackBufferWidth: 1280
+        DefaultBackBufferHeight: 720
+        AdaptBackBufferToScreen: false
+        DefaultGraphicsProfile: Level_10_0
+        ColorSpace: Linear
+        DisplayOrientation: Default
+    - !Stride.Streaming.StreamingSettings,Stride.Rendering
+        ManagerUpdatesInterval: 0:00:00:00.0330000
+        ResourceLiveTimeout: 0:00:00:08.0000000
+    - !Stride.Assets.Textures.TextureSettings,Stride.Assets
+        TextureQuality: Fast
+SplashScreenTexture: d26edb11-10bd-403c-b3c2-9c7fcccf25e5:/Stride.Engine/StrideDefaultSplashScreen
+SplashScreenColor: {R: 0, G: 0, B: 0, A: 255}
