@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <RootNamespace>IINT.DecalDBuffer.Assets</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>1.0.0</Version>
+    <!-- What this companion carries: asset types, compilers, templates and icons, loaded by the asset compiler and the Game Studio -->
+    <StridePackageKind>Assets</StridePackageKind>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Stride.Core.Assets" Version="4.5.11-dev2" />
+    <PackageReference Include="Stride.AssetCompiler" Version="4.5.11-dev2" IncludeAssets="build;buildTransitive" />
+    <ProjectReference Include="..\IINT.DecalDBuffer\IINT.DecalDBuffer.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Templates\**" />
+    <None Remove="Resources\*.png" />
+    <EmbeddedResource Include="Resources\*.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <StrideUpgradeRecord Include="Stride" Version="4.5.11-dev2" />
+  </ItemGroup>
+</Project>

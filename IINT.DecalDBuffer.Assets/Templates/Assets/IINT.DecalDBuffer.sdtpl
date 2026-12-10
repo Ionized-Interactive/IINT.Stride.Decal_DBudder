@@ -1,0 +1,8 @@
+!TemplateAssetFactory
+Id: 350DAF1F-5332-41CF-B240-4CE17EE8F60B
+AssetTypeName: DecalDBufferAsset
+Name: IINT.DecalDBuffer
+Scope: Asset
+Description: A IINT.DecalDBuffer asset
+Group: IINT.DecalDBuffer
+DefaultOutputName: IINT.DecalDBuffer

@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- Toolkit-neutral (no WPF reference), so no Windows-only target framework: any Game Studio toolkit loads it -->
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <RootNamespace>IINT.DecalDBuffer.Editor</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>1.0.0</Version>
+    <!-- What this companion carries: Game Studio extensions (gizmos, previews); only the Game Studio loads it -->
+    <StridePackageKind>Editor</StridePackageKind>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Stride.Assets.Editor" Version="4.5.11-dev2" />
+    <PackageReference Include="Stride.AssetCompiler" Version="4.5.11-dev2" IncludeAssets="build;buildTransitive" />
+    <ProjectReference Include="..\IINT.DecalDBuffer\IINT.DecalDBuffer.csproj" />
+    <ProjectReference Include="..\IINT.DecalDBuffer.Assets\IINT.DecalDBuffer.Assets.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Remove="Resources\*.png" />
+    <EmbeddedResource Include="Resources\*.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <StrideUpgradeRecord Include="Stride" Version="4.5.11-dev2" />
+  </ItemGroup>
+</Project>
