@@ -1,0 +1,7 @@
+!Texture
+Id: 96aa8fb5-acc8-402c-81d0-a0809cebf0f3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../Resources/skybox.dds
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

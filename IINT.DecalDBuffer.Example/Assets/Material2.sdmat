@@ -1,0 +1,12 @@
+!MaterialAsset
+Id: a11a56fd-94d1-46bb-928a-0c97cdb10af7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Attributes:
+    Diffuse: !MaterialDiffuseMapFeature
+        DiffuseMap: !ComputeColor
+            Value: {R: 0.25700676, G: 0.12304687, B: 0.46875, A: 1.0}
+    DiffuseModel: !MaterialDiffuseLambertModelFeature {}
+    Overrides:
+        UVScale: {X: 1.0, Y: 1.0}
+Layers: {}

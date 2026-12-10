@@ -1,0 +1,6 @@
+!SkyboxAsset
+Id: 35756790-f2c9-4bd3-942b-0a60a5927f82
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+CubeMap: 96aa8fb5-acc8-402c-81d0-a0809cebf0f3:skybox
+IsSpecularOnly: true

@@ -1,6 +1,7 @@
 <Solution>
   <Project Path="IINT.DecalDBuffer.Assets/IINT.DecalDBuffer.Assets.csproj" />
   <Project Path="IINT.DecalDBuffer.Editor/IINT.DecalDBuffer.Editor.csproj" />
+  <Project Path="IINT.DecalDBuffer.Example/IINT.DecalDBuffer.Example.csproj" />
   <Project Path="IINT.DecalDBuffer.Windows/IINT.DecalDBuffer.Windows.csproj" DefaultStartup="true" />
   <Project Path="IINT.DecalDBuffer/IINT.DecalDBuffer.csproj" />
 </Solution>

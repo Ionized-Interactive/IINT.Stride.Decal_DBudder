@@ -1,0 +1,129 @@
+!SceneAsset
+Id: 0227eb27-d811-41ef-aadc-b579b910aaad
+SerializedVersion: {Stride: 3.1.0.2}
+Tags: []
+ChildrenIds: []
+Offset: {X: 0.0, Y: 0.0, Z: 0.0}
+Hierarchy:
+    RootParts:
+        - ref!! c3204823-c952-4b04-b4a1-274bc09e855e
+        - ref!! e2c8d079-19de-46c9-9696-478ead2130d1
+        - ref!! 0adbf5b5-e302-4b5f-bafb-e5c4497ca0d6
+        - ref!! 9a87b1fb-e5ca-4d79-b640-eb30544fb2f5
+        - ref!! ba444eac-0773-42ca-8985-20bc9ac5ee28
+    Parts:
+        -   Entity:
+                Id: 0adbf5b5-e302-4b5f-bafb-e5c4497ca0d6
+                Name: Sphere
+                Components:
+                    39bbe39e5d3bb05d998e9ed2c5c173a7: !TransformComponent
+                        Id: 09809c89-ecb8-4a49-8963-c98bd7ca1b8c
+                        Position: {X: -0.57128906, Y: 0.0, Z: 0.9836168}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    2edb83ce9177c9978dcfba59102ead38: !ModelComponent
+                        Id: be691634-e8e1-44b0-9930-00f40cb15905
+                        Model: 48f90971-2554-4063-856d-8a73ec82195e:Sphere
+                        Materials: {}
+        -   Entity:
+                Id: 9a87b1fb-e5ca-4d79-b640-eb30544fb2f5
+                Name: Sphere
+                Components:
+                    66110de166f33b3fe9e9c9318450d62d: !TransformComponent
+                        Id: 44a0f9c1-a2e4-4806-9bbd-20e94de1a2c6
+                        Position: {X: 0.51927143, Y: 0.41505525, Z: 0.48994452}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    126fd3b01a442ee0c335a17ff3eae186: !ModelComponent
+                        Id: e70e929b-f3a9-49e6-951f-5b7c5558aee9
+                        Model: 48f90971-2554-4063-856d-8a73ec82195e:Sphere
+                        Materials:
+                            87f88798410bf4a31c69beb81178b034~0: eb866827-cd6b-49b3-b690-e92e917baf6e:Material
+        -   Entity:
+                Id: ba444eac-0773-42ca-8985-20bc9ac5ee28
+                Name: Plane
+                Components:
+                    23df4fa939b32c5bb220da1af9f2eccf: !TransformComponent
+                        Id: 5a6ea4e2-3cfe-427d-9b83-17234eeb5f02
+                        Position: {X: -0.040382862, Y: 4.861674, Z: -4.8971095}
+                        Rotation: {X: 0.70710677, Y: 0.0, Z: 0.0, W: 0.70710677}
+                        Scale: {X: 10.0, Y: 1.0, Z: 10.0}
+                        Children: {}
+                    ea01b9e1d8dcbd666a9b42ef8d870009: !ModelComponent
+                        Id: 2ad837c1-c79c-42d0-9c6c-67c46990a752
+                        Model: e7fa51ec-a4f0-4e65-8bdd-9b0d6b7b5fe8:Plane
+                        Materials: {}
+        -   Entity:
+                Id: c3204823-c952-4b04-b4a1-274bc09e855e
+                Name: Skybox light
+                Components:
+                    d2e9b2fde6d41010fabeeae331a9856b: !TransformComponent
+                        Id: 43d503fd-963e-4add-ad05-c0da7df05d68
+                        Position: {X: 0.0, Y: 0.0, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children:
+                            2864275069886c36210fdbc57885db6b: ref!! 35b6a0a3-baf8-4f79-817c-21dcd48d93e2
+                            ce446efbb9d766fc3039356983b500a1: ref!! 7c358f39-df56-45cb-8a31-3a3e4ff26f44
+                    2ad15067deda24dbc4acf9ae42b08016: !LightComponent
+                        Id: a16e6f22-48fb-4297-b91c-8e10179c2bad
+                        Type: !LightSkybox
+                            Skybox: 35756790-f2c9-4bd3-942b-0a60a5927f82:Skybox
+                    2c7f2dc072b1e4c4150d3765d313e7e5: !BackgroundComponent
+                        Id: 2796179e-93e1-45e5-a587-bbe2a2d44e2e
+                        Texture: 96aa8fb5-acc8-402c-81d0-a0809cebf0f3:skybox
+                        Intensity: 0.5
+        -   Entity:
+                Id: e2c8d079-19de-46c9-9696-478ead2130d1
+                Name: Plane
+                Components:
+                    23df4fa939b32c5bb220da1af9f2eccf: !TransformComponent
+                        Id: baa4c3d6-fb61-47d7-8a6d-9ab310ae0ec3
+                        Position: {X: 0.0, Y: 0.0, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 10.0, Y: 1.0, Z: 10.0}
+                        Children: {}
+                    ea01b9e1d8dcbd666a9b42ef8d870009: !ModelComponent
+                        Id: 4338fe70-fe16-46a4-bd9f-18e62818836b
+                        Model: e7fa51ec-a4f0-4e65-8bdd-9b0d6b7b5fe8:Plane
+                        Materials: {}
+        -   Entity:
+                Id: e792afff-bafe-4c2d-8ade-678e4b1cf70e
+                Name: Directional light
+                Components:
+                    6c1780feaaf275aae19347ff5987436e: !TransformComponent
+                        Id: 35b6a0a3-baf8-4f79-817c-21dcd48d93e2
+                        Position: {X: 0.0, Y: 2.0, Z: 0.0}
+                        Rotation: {X: -0.63460064, Y: -0.11316675, Z: -0.10246025, W: 0.75761294}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    23cb13c42f953c05c0e164e35548e7f7: !LightComponent
+                        Id: 4d6460b6-572c-48f9-976e-82bf5d967dd7
+                        Type: !LightDirectional
+                            Color: !ColorRgbProvider
+                                Value: {R: 1.0, G: 1.0, B: 1.0}
+                            Shadow:
+                                Enabled: true
+                                Size: Large
+                                DepthRange: {}
+                                PartitionMode: !LightDirectionalShadowMap.PartitionLogarithmic {}
+                                ComputeTransmittance: false
+                                BiasParameters: {}
+        -   Entity:
+                Id: ee43b102-c112-4d6e-be3f-16c928fd6d83
+                Name: Ambient light
+                Components:
+                    34ff093ebe506d3d43c25f5b269c47da: !TransformComponent
+                        Id: 7c358f39-df56-45cb-8a31-3a3e4ff26f44
+                        Position: {X: 0.0, Y: 0.0, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    33f968e8446d3a2b1e9964527f816b38: !LightComponent
+                        Id: d11a34cf-4f4c-475b-ad6b-a758afaeba3f
+                        Type: !LightAmbient
+                            Color: !ColorRgbProvider
+                                Value: {R: 1.0, G: 1.0, B: 1.0}
+                        Intensity: 0.2

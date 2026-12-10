@@ -12,9 +12,9 @@
     <StridePlatform>Windows</StridePlatform>
   </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="..\IINT.DecalDBuffer\IINT.DecalDBuffer.csproj" />
+    <StrideUpgradeRecord Include="Stride" Version="4.5.11-dev2" />
   </ItemGroup>
   <ItemGroup>
-    <StrideUpgradeRecord Include="Stride" Version="4.5.11-dev2" />
+    <ProjectReference Include="..\IINT.DecalDBuffer.Example\IINT.DecalDBuffer.Example.csproj" />
   </ItemGroup>
 </Project>
