@@ -70,7 +70,7 @@ Hierarchy:
                     2ad15067deda24dbc4acf9ae42b08016: !LightComponent
                         Id: a16e6f22-48fb-4297-b91c-8e10179c2bad
                         Type: !LightSkybox
-                            Skybox: 35756790-f2c9-4bd3-942b-0a60a5927f82:Skybox
+                            Skybox: 35756790-f2c9-4bd3-942b-0a60a5927f82:Skybox (2)
                     2c7f2dc072b1e4c4150d3765d313e7e5: !BackgroundComponent
                         Id: 2796179e-93e1-45e5-a587-bbe2a2d44e2e
                         Texture: 96aa8fb5-acc8-402c-81d0-a0809cebf0f3:skybox

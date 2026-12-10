@@ -117,24 +117,6 @@ RenderFeatures:
                 RenderStage: ref!! a7bd8be7-c726-48c9-b8c9-19826b8faeb8
                 EffectName: Test
 SharedRenderers:
-    60459475d3a3adaf2d1ba5d99913ca75: !Stride.Rendering.Compositing.ForwardRenderer,Stride.Engine
-        Id: 37d26a10-ab60-4808-acab-5609225bf860
-        Clear:
-            Id: 4bc4b2ca-027e-4e4a-94cb-2912709bef5f
-            Color: {R: 0.40491876, G: 0.41189542, B: 0.43775, A: 1.0}
-        LightProbes: true
-        OpaqueRenderStage: ref!! 5af88477-f870-43a3-abbb-95e29ccac9d4
-        TransparentRenderStage: ref!! a7bd8be7-c726-48c9-b8c9-19826b8faeb8
-        ShadowMapRenderStages:
-            fc4d1e0de5c2b0bbc27bcf96e9a848fd: ref!! 117a8c0a-0b76-4d62-be6d-ea6101ee4c39
-            87ff1d9cdd52418daf76385176a0e316: ref!! ad587c40-fbf7-48d8-b234-40e617def70a
-            5e059d4cc2db4ee8a1f28a40f4ac3ae8: ref!! b44fead9-0d51-4101-b89f-e59ec52c1a16
-        GBufferRenderStage: ref!! 13ae2d3a-294c-4d6f-ac62-3df1b654d6bf
-        PostEffects: !PostProcessingEffects ref!! 28519136-a7a2-4993-8e89-120f82605a74
-        LightShafts: null
-        SubsurfaceScatteringBlurEffect: null
-        MSAALevel: None
-        MSAAResolver: {}
     d5b2e71c088247e21556decdce138d96: !Stride.Rendering.Compositing.ForwardRenderer,Stride.Engine
         Id: 9e41dcbd-2353-44c1-bbf5-e23159804992
         Clear:
@@ -197,15 +179,36 @@ SharedRenderers:
     ee80a20a9bd99f2d70711114e15fe7ca: !Stride.Rendering.Compositing.DebugRenderer,Stride.Rendering
         Id: 04490607-c9d4-4070-9ac3-ab934b266526
         DebugRenderStages: {}
+    acc1db6739bb7507421694ed3e7b5f77*: !ForwardRenderer_GBuffer
+        Id: 9e2d5c71-dea9-4310-83bc-d94c06083424
+        Clear:
+            Id: 5ad60304-de54-4615-b829-e427659f8eef
+            Color: {R: 0.40392157, G: 0.4117647, B: 0.43529412, A: 1.0}
+        LightProbes: true
+        OpaqueRenderStage: ref!! 5af88477-f870-43a3-abbb-95e29ccac9d4
+        TransparentRenderStage: ref!! a7bd8be7-c726-48c9-b8c9-19826b8faeb8
+        ShadowMapRenderStages:
+            3c5606275d2e2f8fd9761a8ed483134e: ref!! 117a8c0a-0b76-4d62-be6d-ea6101ee4c39
+            133749408d71ba5248de1243f8417df6: ref!! ad587c40-fbf7-48d8-b234-40e617def70a
+            7f01874b0ce48c4a214fd23dc7b10d31: ref!! b44fead9-0d51-4101-b89f-e59ec52c1a16
+        GBufferRenderStage: ref!! 13ae2d3a-294c-4d6f-ac62-3df1b654d6bf
+        PostEffects: !PostProcessingEffects ref!! 28519136-a7a2-4993-8e89-120f82605a74
+        LightShafts:
+            LightBufferDownsampleLevel: 2
+            BoundingVolumeBufferDownsampleLevel: 8
+        SubsurfaceScatteringBlurEffect: null
+        MSAALevel: None
+        MSAAResolver: {}
+    60459475d3a3adaf2d1ba5d99913ca75: ~(Deleted)
 Game: !Stride.Rendering.Compositing.SceneCameraRenderer,Stride.Engine
     Id: 76fe87cf-f574-4ad6-85b8-e9a9586be0e2
     Camera: ref!! d7633683-88bc-452f-8635-da5f1048b0da
     Child: !Stride.Rendering.Compositing.SceneRendererCollection,Stride.Rendering
         Id: 82568e46-92e7-421a-8dca-114a74e0cd69
         Children:
-            d39c5ddbf8b7d5ca02bafb6496b1cc3c: !Stride.Rendering.Compositing.ForwardRenderer,Stride.Engine ref!! 37d26a10-ab60-4808-acab-5609225bf860
+            d39c5ddbf8b7d5ca02bafb6496b1cc3c*: !ForwardRenderer_GBuffer ref!! 9e2d5c71-dea9-4310-83bc-d94c06083424
             01d338078e9b21121ead0868932613dd: !Stride.Rendering.Compositing.DebugRenderer,Stride.Rendering ref!! 04490607-c9d4-4070-9ac3-ab934b266526
     RenderMask: All
 SingleView: !Stride.Rendering.Compositing.ForwardRenderer,Stride.Engine ref!! 9e41dcbd-2353-44c1-bbf5-e23159804992
-Editor: !Stride.Rendering.Compositing.ForwardRenderer,Stride.Engine ref!! 37d26a10-ab60-4808-acab-5609225bf860
+Editor*: !ForwardRenderer_GBuffer ref!! 9e2d5c71-dea9-4310-83bc-d94c06083424
 BlockPositions: {}
