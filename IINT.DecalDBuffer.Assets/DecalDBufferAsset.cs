@@ -10,7 +10,7 @@ namespace IINT.DecalDBuffer.Assets;
 [AssetDescription(".sddecaldbuffer")]
 [AssetContentType(typeof(Decal))]
 [AssetFormatVersion("IINT.DecalDBuffer", "1.0.0.0")]
-[Display(100, "IINT.DecalDBuffer")]
+[Display(100, "Decal")]
 public class DecalDBufferAsset : Asset
 {
     
