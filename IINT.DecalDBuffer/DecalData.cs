@@ -1,6 +1,7 @@
 using Stride.Core;
 using Stride.Core.Serialization;
 using Stride.Core.Serialization.Contents;
+using Stride.Engine;
 using Stride.Rendering;
 
 // The asset files of this plugin and the type their compiled content loads as, for the asset URL constants generator

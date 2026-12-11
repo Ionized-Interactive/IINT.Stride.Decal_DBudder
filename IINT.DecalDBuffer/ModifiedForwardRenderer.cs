@@ -15,6 +15,7 @@ namespace IINT.DecalDBuffer
     [Display("Forward Renderer + GBuffer")]
     public class ForwardRenderer_GBuffer : ForwardRenderer
     {
+        /// [HACK] Stride only enables Norm/Roughness G-Buffers if screen space reflections are used.
         protected override void ValidateOpaqueStageOutput(RenderOutputValidator renderOutputValidator, RenderContext renderContext)
         {
             renderOutputValidator.Add<ColorTargetSemantic>(renderContext.RenderOutput.RenderTargetFormat0);
@@ -26,7 +27,7 @@ namespace IINT.DecalDBuffer
             
             renderOutputValidator.Add<SpecularColorRoughnessTargetSemantic>(PixelFormat.R8G8B8A8_UNorm);
 
-            //Initial behiavour copied from Stride's "ForwardRenderer" class.
+            //Initial behiavour copied from Stride's "ForwardRenderer" class. Comment related to sampling integers was removed.
             if (PostEffects != null)
             {
                 if (PostEffects.RequiresVelocityBuffer)
@@ -36,8 +37,6 @@ namespace IINT.DecalDBuffer
 
                 if (SubsurfaceScatteringBlurEffect != null)
                 {
-                    // TODO: This is just a workaround for now, because I can't sample an integer texture in a post process.
-                    //       Should use this instead: PixelFormat.R8_UInt
                     renderOutputValidator.Add<MaterialIndexTargetSemantic>(PixelFormat.R16_Float);
                 }
             }

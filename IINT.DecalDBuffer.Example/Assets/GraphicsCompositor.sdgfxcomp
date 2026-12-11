@@ -193,9 +193,7 @@ SharedRenderers:
             7f01874b0ce48c4a214fd23dc7b10d31: ref!! b44fead9-0d51-4101-b89f-e59ec52c1a16
         GBufferRenderStage: ref!! 13ae2d3a-294c-4d6f-ac62-3df1b654d6bf
         PostEffects: !PostProcessingEffects ref!! 28519136-a7a2-4993-8e89-120f82605a74
-        LightShafts:
-            LightBufferDownsampleLevel: 2
-            BoundingVolumeBufferDownsampleLevel: 8
+        LightShafts: null
         SubsurfaceScatteringBlurEffect: null
         MSAALevel: None
         MSAAResolver: {}

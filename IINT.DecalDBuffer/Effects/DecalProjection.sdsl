@@ -1,8 +1,10 @@
-//TODO: A blank shader is left here.
-shader DecalProjection : ComputeColor
+namespace IINT.DecalDBuffer.Effects
 {
-    override float4 Compute()
-    {
-        return float4(1, 1, 1, 1);
-    }
+    internal shader DecalProjection : ImageEffectShader
+    {   
+        override float4 Compute()
+        {
+            return float4(1, 1, 1, 1);
+        }
+    };
 };
