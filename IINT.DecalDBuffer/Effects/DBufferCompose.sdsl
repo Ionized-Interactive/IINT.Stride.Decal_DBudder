@@ -1,16 +1,8 @@
 namespace IINT.DecalDBuffer.Effects
 {	
-	internal shader DBufferCompose : ShaderBase
+	internal shader DBufferCompose : ShaderBase, NormalPack
 	{
-		struct DBufferOutput
-		{
-			float4 Albedo : SV_Target0;
-			float4 Normal : SV_Target1;
-			float4 Roughness : SV_Target2;
-		};
-
 		stage Texture2D<float4> GBuffer_Albedo : register(t0);
-		// In "ForwardRenderer" the normal buffer was declared as R16G16B16A16_Float or R10G10B10A2_UNorm. What is the alpha channel used for?
 		stage Texture2D<float4> GBuffer_Normal : register(t1);
 		stage Texture2D<float4> GBuffer_Roughness : register(t2);
 		
@@ -30,7 +22,7 @@ namespace IINT.DecalDBuffer.Effects
             return gbuffer.rgb * (1.0f - dbuffer.a) + dbuffer.rgb * dbuffer.a;
         }
 
-		float4 CombineNormal(float4 gbuffer_norm, float4 dbuffer_norm, float alpha)
+		float3 CombineNormal(float3 gbuffer_norm, float3 dbuffer_norm, float alpha)
 		{
 			return normalize(gbuffer_norm * (1.0f - alpha) + dbuffer_norm * alpha);
         }
@@ -45,11 +37,16 @@ namespace IINT.DecalDBuffer.Effects
 			float4 gbuffer_albedo = GBuffer_Albedo.Sample(PointSampler, uv);
 			float alpha = gbuffer_albedo.a;
             streams.ColorTarget = CombineAlbedo(gbuffer_albedo, DBuffer_Albedo.Sample(PointSampler, uv));
-			streams.ColorTarget1 = CombineNormal(GBuffer_Normal.Sample(PointSampler, uv), DBuffer_Normal.Sample(PointSampler, uv), alpha);
+			streams.ColorTarget1 = float4(
+				EncodeNormal( CombineNormal(
+					DecodeNormal(GBuffer_Normal.Sample(PointSampler, uv).rgb),
+					DecodeNormal(DBuffer_Normal.Sample(PointSampler, uv).rgb),
+				alpha),
+			), 1.0f);
 
 			float4 gbuffer_roughness = GBuffer_Roughness.Sample(PointSampler, uv);
             gbuffer_roughness.a = CombineRoughness(GBuffer_Roughness.Sample(PointSampler, uv).a, DBuffer_Roughness.Sample(PointSampler, uv).a, alpha);
 			streams.ColorTarget2 = gbuffer_roughness;
         }
-	}
+	};
 }
